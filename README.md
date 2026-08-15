@@ -1,7 +1,7 @@
 # FasalAlert — Crop Stress & Weather Risk Advisory Dashboard
 
 **Group:** SpatioFarm  
-**Members:** K. Yaswanthi, Swathi A Patil, Sathvik, Himanshu   
+**Members:** K. Yaswanthi, Swathi A Patil, Sathwik, Himanshu   
 **Course:** MSc Agriculture Analytics — Python Project 2026  
 
 ---
